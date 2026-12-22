@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 # install.sh
 
@@ -9,8 +8,6 @@ cd ~
 # =================================
 # CONFIGURATION
 # =================================
-
-GITHUB_PAT="YOUR_NEW_GITHUB_PAT"
 
 ZIP_URL="https://api.github.com/repos/qolbudr/public-kbot/contents/zip/kbot-linux-arm.zip?ref=main"
 
@@ -146,4 +143,3 @@ echo "================================"
 
 # Run symlink
 bash ~/symlink.sh < /dev/tty
-```
