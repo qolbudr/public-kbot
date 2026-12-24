@@ -1,1 +1,2 @@
-g|email@gmail.com\nk|kakao@example.com
+email@gmail.com
+email@kakao.com

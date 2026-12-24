@@ -1,1 +1,1 @@
-email@example.com|password|<TOKEN>
+email@example.com|password|<TOKEN_FROM_KBOT_HELPER>
